@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101b58" />
+  <meta name="description" content="The Reading Therapy helps children build strong reading skills and become smart, confident learners through fun phonics, grammar and maths classes. Online and offline classes." />
+  <title>The Reading Therapy | Building Strong Readers & Smart Learners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#111b59;--blue:#243b91;--cyan:#19b8ce;--yellow:#ffc928;--ink:#172044;--muted:#68718c;--paper:#fbfcff;--line:#e8ebf5;--white:#fff;--shadow:0 22px 65px rgba(25,39,104,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}
+    .topbar{background:var(--navy);color:#fff;font-size:13px;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:15px;align-items:center}.topbar strong{color:#ffe16a;letter-spacing:.2px}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(232,235,245,.85)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px}.brand img{width:70px;height:70px;object-fit:contain}.brand span{font-family:Nunito,sans-serif;font-weight:900;color:var(--navy);font-size:18px;line-height:1.05}.brand small{display:block;color:var(--muted);font:600 10px "DM Sans";letter-spacing:1.1px;margin-top:5px}.links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:700;color:#4c5574}.links a:hover{color:var(--cyan)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:14px 22px;background:var(--yellow);color:var(--navy);font-weight:800;box-shadow:0 9px 22px rgba(255,201,40,.25);transition:.2s;cursor:pointer}.btn:hover{transform:translateY(-2px);box-shadow:0 13px 28px rgba(255,201,40,.32)}.btn.blue{background:var(--navy);color:#fff;box-shadow:0 9px 22px rgba(17,27,89,.18)}.menu{display:none;background:none;border:0;color:var(--navy);font-size:27px}
+    .hero{position:relative;overflow:hidden;padding:76px 0 82px;background:radial-gradient(circle at 83% 20%,rgba(25,184,206,.13),transparent 24%),radial-gradient(circle at 6% 80%,rgba(255,201,40,.13),transparent 23%),linear-gradient(135deg,#f9fbff 0%,#f0f5ff 100%)}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}.hero:before{width:380px;height:380px;border:1px solid rgba(25,184,206,.18);right:-170px;top:50px}.hero:after{width:230px;height:230px;border:1px dashed rgba(255,201,40,.5);left:-130px;bottom:-120px}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:54px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#e4f9fc;color:#087f91;border-radius:99px;padding:8px 14px;font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(25,184,206,.13)}h1,h2,h3{font-family:Nunito,sans-serif;line-height:1.12;margin:0;color:var(--navy)}h1{font-size:clamp(42px,5.3vw,68px);font-weight:900;letter-spacing:-2.5px;margin:20px 0 18px}h1 em{font-style:normal;color:var(--cyan);position:relative}h1 em:after{content:"";height:8px;background:var(--yellow);position:absolute;bottom:1px;left:0;right:0;z-index:-1;border-radius:9px;transform:rotate(-1deg)}.hero p{font-size:18px;color:#5d6684;max-width:540px;margin:0 0 28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.proof{display:flex;gap:20px;align-items:center;margin-top:32px;color:#69728e;font-size:12px;font-weight:700}.proof b{color:var(--navy);font-size:14px}.proof span{display:flex;align-items:center;gap:7px}.proof .dot{width:6px;height:6px;background:var(--yellow);border-radius:50%}
+    .hero-art{position:relative;min-height:480px;display:grid;place-items:center}.art-card{position:relative;width:min(100%,470px);background:#fff;border:1px solid #edf0f8;border-radius:34px;padding:25px;box-shadow:var(--shadow);transform:rotate(1.5deg)}.art-card img{width:100%;display:block;max-height:400px;object-fit:contain;border-radius:20px}.float{position:absolute;z-index:2;border-radius:18px;background:#fff;padding:13px 17px;box-shadow:0 14px 36px rgba(25,39,104,.13);font-size:13px;font-weight:800;color:var(--navy)}.float b{display:block;font:900 22px Nunito;color:var(--cyan)}.float.one{left:-5px;top:55px;transform:rotate(-5deg)}.float.two{right:-16px;bottom:53px;transform:rotate(4deg)}.spark{position:absolute;color:var(--yellow);font-size:34px}.spark.s1{top:15px;right:35px}.spark.s2{bottom:5px;left:35px;color:var(--cyan)}
+    .strip{background:var(--navy);color:#fff;padding:18px 0}.strip .wrap{display:flex;justify-content:space-around;align-items:center;gap:18px;flex-wrap:wrap}.strip-item{display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px}.strip-item span{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.12);color:#ffe16a;font-size:17px}
+    section{padding:88px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.kicker{color:#0a9caf;text-transform:uppercase;letter-spacing:1.7px;font-size:11px;font-weight:900}.section-head h2{font-size:clamp(31px,4vw,44px);letter-spacing:-1.2px;margin:10px 0 12px}.section-head p{margin:0;color:var(--muted);font-size:16px}
+    .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.program{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 9px 30px rgba(25,39,104,.045);transition:.25s;position:relative;overflow:hidden}.program:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.program:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-42px;top:-42px;background:var(--tint)}.program .ico{width:56px;height:56px;display:grid;place-items:center;border-radius:18px;background:var(--tint);font-size:26px;margin-bottom:21px}.program h3{font-size:23px;margin-bottom:9px}.program p{font-size:14px;color:var(--muted);margin:0}.program .tag{display:inline-block;margin-top:20px;color:var(--blue);font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:1px}
+    .why{background:#f0f5ff}.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.why-visual{background:linear-gradient(145deg,#172665,#263e99);border-radius:32px;min-height:390px;padding:35px;color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}.why-visual:before{content:"";position:absolute;width:290px;height:290px;border:1px solid rgba(255,255,255,.18);border-radius:50%;top:-90px;right:-70px}.why-visual:after{content:"✦";position:absolute;right:42px;top:35px;font-size:42px;color:var(--yellow)}.why-visual .big{font:900 70px Nunito;line-height:1;color:#ffe16a}.why-visual h3{color:#fff;font-size:30px;margin:12px 0}.why-visual p{color:#d7defb;margin:0;max-width:300px}.why-copy h2{font-size:clamp(31px,4vw,44px);margin:10px 0 16px}.why-copy>p{color:var(--muted);margin:0 0 24px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:17px}.feature{display:flex;gap:11px;align-items:flex-start;font-size:14px;font-weight:800;color:#303b63}.check{flex:0 0 25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#dff8f7;color:#0797a4;font-size:13px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{text-align:center;padding:27px 23px;border:1px solid var(--line);background:#fff;border-radius:22px}.step .num{width:44px;height:44px;margin:0 auto 15px;border-radius:15px;background:#fff4ca;color:#997000;display:grid;place-items:center;font:900 18px Nunito}.step:nth-child(2) .num{background:#e0f8fb;color:#087f91}.step:nth-child(3) .num{background:#e9edff;color:#263e99}.step h3{font-size:20px;margin-bottom:8px}.step p{font-size:13px;color:var(--muted);margin:0}
+    .cta{padding:0 0 88px}.cta-panel{background:linear-gradient(120deg,#111b59,#263e99);border-radius:30px;padding:52px 55px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}.cta-panel:after{content:"✦";position:absolute;right:30%;top:-36px;font-size:150px;color:rgba(255,255,255,.06)}.cta-panel h2{font-size:clamp(29px,4vw,42px);color:#fff;max-width:580px;margin:0 0 10px}.cta-panel p{color:#d9e0ff;margin:0}.cta-panel .btn{position:relative;z-index:1;white-space:nowrap}
+    .contact{background:#f0f5ff}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}.contact-copy h2{font-size:42px;margin:10px 0 15px}.contact-copy p{color:var(--muted)}.contact-note{margin-top:25px;padding:18px;border-radius:18px;background:#fff;border:1px solid var(--line);font-size:13px;color:#58617e}.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 14px 40px rgba(25,39,104,.06)}.contact-card h3{font-size:22px;margin:12px 0 9px}.contact-card p{font-size:14px;color:var(--muted);min-height:88px}.contact-icon{width:48px;height:48px;border-radius:15px;background:#e9edff;color:var(--navy);display:grid;place-items:center;font-size:25px}.whatsapp-card .contact-icon{background:#e2f8e9;color:#168447}.whatsapp-btn{background:#1fae62;color:#fff;box-shadow:0 9px 22px rgba(31,174,98,.18)}.contact-card .btn{width:100%;font-size:13px;padding:13px 14px}
+    footer{background:#0c1446;color:#fff;padding:42px 0 22px}.foot-top{display:flex;justify-content:space-between;gap:35px;align-items:center;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.13)}.foot-brand{display:flex;align-items:center;gap:13px}.foot-brand img{width:78px;height:78px;object-fit:contain;background:#fff;border-radius:15px}.foot-brand strong{display:block;font:900 20px Nunito}.foot-brand small{color:#b8c1e9}.foot-links{display:flex;gap:20px;flex-wrap:wrap;color:#cbd2f1;font-size:13px;font-weight:700}.copyright{display:flex;justify-content:space-between;gap:15px;padding-top:20px;color:#9da8d7;font-size:11px}.social{color:#ffe16a}
+    @media(max-width:850px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;padding:22px;width:100%;box-shadow:0 18px 25px rgba(0,0,0,.08);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.why-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:55px 0}.hero-art{min-height:390px}.art-card{width:min(82%,450px)}.programs{grid-template-columns:1fr 1fr}.why-grid{gap:35px}.why-visual{min-height:300px}.cta-panel{padding:38px;align-items:flex-start;flex-direction:column}.foot-top{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.topbar .wrap{justify-content:center;text-align:center}.topbar .wrap span:last-child{display:none}.brand img{width:58px;height:58px}.brand span{font-size:16px}.nav{height:70px}.links{top:70px}.hero{padding:45px 0 58px}h1{font-size:44px;letter-spacing:-1.8px}.hero p{font-size:16px}.hero-art{min-height:315px}.art-card{padding:14px;border-radius:23px}.float{padding:9px 12px;font-size:11px}.float b{font-size:17px}.float.one{left:-3px;top:28px}.float.two{right:-3px;bottom:20px}.proof{gap:10px;flex-wrap:wrap}.strip .wrap{justify-content:flex-start}.strip-item{width:calc(50% - 10px);font-size:12px}section{padding:65px 0}.programs,.steps{grid-template-columns:1fr}.program{padding:24px}.feature-list{grid-template-columns:1fr}.why-visual{min-height:260px}.why-visual .big{font-size:58px}.cta{padding-bottom:65px}.cta-panel{padding:30px 24px;border-radius:23px}.contact-actions{grid-template-columns:1fr}.contact-card p{min-height:0}.contact-copy h2{font-size:35px}.copyright{flex-direction:column}.foot-links{gap:14px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span><strong>Little steps. Big learning.</strong> Helping young minds grow with confidence.</span><span>Online + Offline Learning</span></div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="The Reading Therapy home">
+        <img src="reading-therapy-logo.png" alt="The Reading Therapy logo">
+        <span>THE READING<br>THERAPY<small>BUILDING SMARTER TOMORROWS</small></span>
+      </a>
+      <nav class="links" id="navLinks"><a href="#programs">What We Teach</a><a href="#why">Why Us</a><a href="#journey">How It Works</a><a href="#contact">Contact</a></nav>
+      <a class="btn" href="https://wa.me/919465994659?text=Hi%20The%20Reading%20Therapy%2C%20I%27d%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener">WhatsApp Us <span>↗</span></a>
+      <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><i></i> A happier way to learn</div>
+          <h1>Strong readers.<br><em>Smart learners.</em><br>Bright futures.</h1>
+          <p>Every child learns differently. We make learning feel simple, joyful and meaningful—with engaging classes that help children build skills and confidence, one little win at a time.</p>
+          <div class="hero-actions"><a class="btn" href="https://wa.me/919465994659?text=Hi%20The%20Reading%20Therapy%2C%20I%27d%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="btn blue" href="tel:+919465994659">Call Us</a></div>
+          <div class="proof"><span><i class="dot"></i> Phonics & Reading</span><span><i class="dot"></i> Grammar</span><span><i class="dot"></i> Maths</span></div>
+        </div>
+        <div class="hero-art">
+          <span class="spark s1">✦</span><span class="spark s2">✧</span>
+          <div class="art-card"><img src="reading-therapy-logo.png" alt="Children reading together — The Reading Therapy"></div>
+          <div class="float one"><b>Learn</b>with a smile ✨</div>
+          <div class="float two"><b>Grow</b>at your own pace</div>
+        </div>
+      </div>
+    </section>
+    <div class="strip"><div class="wrap">
+      <div class="strip-item"><span>✦</span> Child-friendly learning</div><div class="strip-item"><span>⌂</span> Online + Offline Classes</div><div class="strip-item"><span>♡</span> Confidence through practice</div><div class="strip-item"><span>★</span> Learning made fun</div>
+    </div></div>
+    <section id="programs">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Learning that clicks</div><h2>Big skills begin with little steps.</h2><p>Build a strong foundation with focused classes designed to make core skills easier to understand and use.</p></div>
+        <div class="programs">
+          <article class="program" style="--tint:#e0f8fb"><div class="ico">📖</div><h3>Phonics & Reading</h3><p>Build sound awareness, letter-sound connections, blending and reading confidence through engaging practice.</p><span class="tag">Read with confidence →</span></article>
+          <article class="program" style="--tint:#fff4cf"><div class="ico">✍️</div><h3>Grammar</h3><p>Strengthen language foundations, sentence building and everyday communication with clear, guided learning.</p><span class="tag">Express with clarity →</span></article>
+          <article class="program" style="--tint:#e9edff"><div class="ico">➗</div><h3>Maths</h3><p>Make numbers and concepts easier to understand with step-by-step explanations and practice.</p><span class="tag">Think with confidence →</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="why" id="why">
+      <div class="wrap why-grid">
+        <div class="why-visual"><div class="big">Learn<br>♡ Grow</div><h3>Every child deserves to feel capable.</h3><p>A supportive learning space where questions are welcome and progress is celebrated.</p></div>
+        <div class="why-copy"><div class="kicker">More than a class</div><h2>Make learning a moment they look forward to.</h2><p>At The Reading Therapy, our focus is on helping children develop essential learning skills in a positive, encouraging environment.</p>
+          <div class="feature-list">
+            <div class="feature"><span class="check">✓</span><span>Fun, engaging learning activities</span></div>
+            <div class="feature"><span class="check">✓</span><span>Clear, child-friendly explanations</span></div>
+            <div class="feature"><span class="check">✓</span><span>Practice that builds confidence</span></div>
+            <div class="feature"><span class="check">✓</span><span>Online and offline class options</span></div>
+            <div class="feature"><span class="check">✓</span><span>Focus on strong foundations</span></div>
+            <div class="feature"><span class="check">✓</span><span>A warm, encouraging approach</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="journey">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Getting started is easy</div><h2>A simple path to confident learning.</h2><p>We start by understanding your child’s learning needs, then help you choose a suitable class.</p></div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Connect with us</h3><p>Tell us a little about your child and the skills you want to strengthen.</p></div>
+          <div class="step"><div class="num">02</div><h3>Find the right fit</h3><p>Discuss the learning area and whether online or offline classes suit your family.</p></div>
+          <div class="step"><div class="num">03</div><h3>Start growing</h3><p>Begin the learning journey with practice, encouragement and small milestones.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta"><div class="wrap"><div class="cta-panel"><div><h2>Let’s turn “I can’t” into “I did it!”</h2><p>Give your child a joyful start to stronger learning.</p></div><a class="btn" href="https://wa.me/919465994659?text=Hi%20The%20Reading%20Therapy%2C%20I%27d%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener">WhatsApp to Enquire ↗</a></div></div></section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy"><div class="kicker">We'd love to hear from you</div><h2>Let's find the right class for your child.</h2><p>Have questions about phonics, reading, grammar or maths? Speak directly with our team. We’ll help you explore the learning options available for your child.</p><div class="contact-note"><strong>Online + Offline Classes</strong><br>Phonics • Grammar • Maths<br><br><strong>Call / WhatsApp:</strong> +91 94659 94659</div></div>
+        <div class="contact-actions">
+          <div class="contact-card">
+            <div class="contact-icon">☏</div><h3>Prefer to talk?</h3>
+            <p>Call us and speak with our team about classes, schedules and the best learning option for your child.</p>
+            <a class="btn blue" href="tel:+919465994659">Call +91 94659 94659</a>
+          </div>
+          <div class="contact-card whatsapp-card">
+            <div class="contact-icon">✆</div><h3>Let's chat on WhatsApp!</h3>
+            <p>Send us a message to enquire about classes. We’ll be happy to help you get started.</p>
+            <a class="btn whatsapp-btn" href="https://wa.me/919465994659?text=Hi%20The%20Reading%20Therapy%2C%20I%27d%20like%20to%20enquire%20about%20classes." target="_blank" rel="noopener">Click to WhatsApp ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><div class="foot-top"><div class="foot-brand"><img src="reading-therapy-logo.png" alt=""><div><strong>The Reading Therapy</strong><small>Building strong readers & smart learners</small></div></div><div class="foot-links"><a href="#programs">Classes</a><a href="#why">Our Approach</a><a href="#contact">Enquire</a><a class="social" href="https://wa.me/919465994659" target="_blank" rel="noopener">WhatsApp ↗</a></div></div><div class="copyright"><span>© <span id="year"></span> The Reading Therapy. All rights reserved.</span><span>Learning made easy & fun for kids!</span></div></div>
+  </footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
